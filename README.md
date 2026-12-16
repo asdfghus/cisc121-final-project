@@ -42,7 +42,7 @@ Install Python 3.12.
 
 ### 2. Clone the repository
 
-git clone ""
+git clone "https://github.com/asdfghus/cisc121-final-project.git"
 cd emojisense
 
 
