@@ -2,8 +2,8 @@
 facial memetic
 
 # demonstration video
-Watch the EmojiSense demonstration
-
+[Watch the EmojiSense demonstration
+](https://youtu.be/n4IMyKYWQio)
 # outside resources
 https://chatgpt.com/share/6b221677-15a0-83e8-8ac6-03475f51ca73
 used a little bit of ai but mainly found youtube videos and searched specefic things online and used google ai overview and reddit
