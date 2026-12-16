@@ -100,6 +100,6 @@ This project was heavily inspired by a previous hackathon i participated in that
 - Improve error handling for unavailable cameras and recognition failures.
 - Allow users to customize the emoji associated with each expression.
 
-## Demonstration Video
+## Demonstration Video again
 
 [Watch the EmojiSense demonstration](https://youtu.be/n4IMyKYWQio)
